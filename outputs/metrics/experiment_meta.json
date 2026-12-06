@@ -1,0 +1,19 @@
+{
+  "stages": [
+    0.1,
+    0.25,
+    0.5,
+    0.75
+  ],
+  "specs": [
+    "arch_lstm",
+    "arch_mlp_snapshot",
+    "arch_transformer",
+    "main_gru",
+    "no_tyre_pit",
+    "seq_15",
+    "seq_40",
+    "seq_5"
+  ],
+  "n_runs": 208
+}

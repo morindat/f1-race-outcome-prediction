@@ -1,0 +1,24 @@
+season,round,session_key,meeting_key,country,location,circuit,date_start,n_drivers,n_laps,n_stints,n_pit,n_position,n_session_result,usable
+2023,1,7953,1141,Bahrain,Sakhir,Sakhir,2023-03-05T15:00:00+00:00,20,1058,70,0,666,20,True
+2023,2,7779,1142,Saudi Arabia,Jeddah,Jeddah,2023-03-19T17:00:00+00:00,20,945,44,0,343,20,True
+2023,3,7787,1143,Australia,Melbourne,Melbourne,2023-04-02T05:00:00+00:00,20,1006,85,0,479,20,True
+2023,4,9070,1207,Azerbaijan,Baku,Baku,2023-04-30T11:00:00+00:00,20,963,43,0,325,20,True
+2023,5,9078,1208,United States,Miami,Miami,2023-05-07T19:30:00+00:00,20,1139,40,0,430,20,True
+2023,6,9086,1209,Italy,Imola,Imola,2023-05-21T13:00:00+00:00,0,0,0,0,0,0,False
+2023,7,9094,1210,Monaco,Monaco,Monte Carlo,2023-05-28T13:00:00+00:00,20,1516,57,0,300,20,True
+2023,8,9102,1211,Spain,Barcelona,Catalunya,2023-06-04T13:00:00+00:00,20,1312,63,43,705,20,True
+2023,9,9110,1212,Canada,Montréal,Montreal,2023-06-18T18:00:00+00:00,20,1318,53,33,346,20,True
+2023,10,9118,1213,Austria,Spielberg,Spielberg,2023-07-02T13:00:00+00:00,20,1355,83,63,532,20,True
+2023,11,9126,1214,United Kingdom,Silverstone,Silverstone,2023-07-09T14:00:00+00:00,20,974,44,24,305,20,True
+2023,12,9133,1215,Hungary,Budapest,Hungaroring,2023-07-23T13:00:00+00:00,20,1255,56,36,464,20,True
+2023,13,9141,1216,Belgium,Spa-Francorchamps,Spa-Francorchamps,2023-07-30T13:00:00+00:00,20,817,57,37,620,20,True
+2023,14,9149,1217,Netherlands,Zandvoort,Zandvoort,2023-08-27T13:00:00+00:00,20,1344,121,101,1012,20,True
+2023,15,9157,1218,Italy,Monza,Monza,2023-09-03T13:00:00+00:00,20,968,45,25,472,20,True
+2023,16,9165,1219,Singapore,Marina Bay,Singapore,2023-09-17T12:00:00+00:00,19,1091,44,25,405,19,True
+2023,17,9173,1220,Japan,Suzuka,Suzuka,2023-09-24T05:00:00+00:00,20,886,63,43,523,20,True
+2023,18,9221,1221,Qatar,Lusail,Lusail,2023-10-08T17:00:00+00:00,20,1009,73,54,1058,20,True
+2023,19,9213,1222,United States,Austin,Austin,2023-10-22T19:00:00+00:00,20,1017,56,36,537,20,True
+2023,20,9181,1223,Mexico,Mexico City,Mexico City,2023-10-29T20:00:00+00:00,20,1286,58,38,564,20,True
+2023,21,9205,1224,Brazil,São Paulo,Interlagos,2023-11-05T17:00:00+00:00,20,1112,87,67,444,20,True
+2023,22,9189,1225,United States,Las Vegas,Las Vegas,2023-11-19T06:00:00+00:00,20,949,51,31,628,20,True
+2023,23,9197,1226,United Arab Emirates,Yas Island,Yas Marina Circuit,2023-11-26T13:00:00+00:00,20,1159,57,37,692,20,True

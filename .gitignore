@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Data (re-downloadable from the APIs)
+data/raw/openf1/*.parquet
+data/raw/cache/
+
+# Large outputs
+outputs/models/*.pt
+
+# Regenerable experiment artifacts
+outputs/predictions/
+outputs/logs/

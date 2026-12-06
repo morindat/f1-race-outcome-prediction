@@ -1,0 +1,13 @@
+{
+  "seasons": [
+    2023,
+    2024
+  ],
+  "sessions_announced": 47,
+  "sessions_usable": 46,
+  "driver_laps": 51108,
+  "total_laps_downloaded": 51108,
+  "positions": 22892,
+  "pit_stops": 1518,
+  "stints": 2659
+}

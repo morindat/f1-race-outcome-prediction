@@ -1,0 +1,16 @@
+{
+  "stages": [
+    0.1,
+    0.25,
+    0.5,
+    0.75
+  ],
+  "specs": [
+    "main_gru"
+  ],
+  "n_runs": 40,
+  "train_season": 2023,
+  "test_season": 2024,
+  "n_train_laps": 24263,
+  "n_test_races": 12
+}

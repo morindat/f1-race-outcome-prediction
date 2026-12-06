@@ -1,0 +1,40 @@
+{
+  "one_winner_per_race": true,
+  "unique_positions_per_race": true,
+  "splits_disjoint": true,
+  "test_races": 12,
+  "cutoff_violations": 0,
+  "features": 18,
+  "nan_in_training_features": 0,
+  "test_sequence_shapes": {
+    "0.1": {
+      "samples": 233,
+      "max_len": 8,
+      "mean_len": 5.4
+    },
+    "0.25": {
+      "samples": 233,
+      "max_len": 18,
+      "mean_len": 14.1
+    },
+    "0.5": {
+      "samples": 233,
+      "max_len": 36,
+      "mean_len": 28.1
+    },
+    "0.75": {
+      "samples": 233,
+      "max_len": 54,
+      "mean_len": 42.0
+    }
+  },
+  "winner_rate": 0.05139664804469274,
+  "retirement_driver_rate": 0.10279329608938548,
+  "races_by_split": {
+    "train": 22,
+    "val": 12,
+    "test": 12
+  },
+  "rows": 50773,
+  "all_passed": true
+}

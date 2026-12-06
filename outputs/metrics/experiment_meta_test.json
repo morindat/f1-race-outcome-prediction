@@ -1,0 +1,20 @@
+{
+  "stages": [
+    0.75
+  ],
+  "specs": [
+    "main_gru",
+    "arch_lstm",
+    "arch_transformer",
+    "arch_mlp_snapshot",
+    "seq_5",
+    "seq_15",
+    "seq_40",
+    "no_tyre_pit"
+  ],
+  "n_runs": 8,
+  "train_season": 2023,
+  "test_season": 2024,
+  "n_train_laps": 24263,
+  "n_test_races": 12
+}
